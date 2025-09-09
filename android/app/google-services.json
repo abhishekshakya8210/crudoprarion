@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727589831705",
+    "project_id": "calling-d3f12",
+    "storage_bucket": "calling-d3f12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727589831705:android:5f0cd3487d9a7efed95688",
+        "android_client_info": {
+          "package_name": "com.example.apple"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8IfbYVasdk5El8rHl_Iervg-C6Bl7TMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
