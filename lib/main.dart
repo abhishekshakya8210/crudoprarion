@@ -1,4 +1,7 @@
 import 'package:apple/crudopration/create.dart';
+import 'package:apple/loginauthantication.dart/loginauthacti.dart';
+import 'package:apple/realtimedatabase/realcreatingscreen.dart';
+import 'package:firebase_database/firebase_database.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
@@ -10,6 +13,9 @@ void main()async {
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
 );
+
+   FirebaseDatabase.instance.databaseURL = 
+   "https://calling-d3f12-default-rtdb.firebaseio.com/";
   runApp(const MyApp());
 }
 
@@ -39,7 +45,9 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Create(),
+      home:Loginauthacti() 
+      //Realcreatingscreen()
+      //Create(),
     );
   }
 }
